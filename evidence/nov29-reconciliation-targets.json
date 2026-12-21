@@ -1,0 +1,165 @@
+{
+ "source": "registry/evidence/2026-11-29/cms-continuation/sequential-build-evidence.json",
+ "family": "referring_provider_and_service",
+ "destroyed_release": {
+  "rows": 17615201,
+  "database_bytes": 1074278400,
+  "database_sha256": "3c6f23ea1450448776e6b71cd153a539777e2162c58b9dd8450756205cbc77df"
+ },
+ "editions": [
+  {
+   "year": 2014,
+   "table": "referring_provider_and_service_2014",
+   "rows": 1790489,
+   "source_sha256": "1b89535c70db5a7aa0e972c5d13d81a9c6ddcc2890bb422f5547a43dbcfe4cd7",
+   "gzip_sha256": "52b49a42fc717a2ac0435b14e1e6326f0384088034a7be3588a435a608de09c6",
+   "full_cell_equality": true,
+   "unique_grain": [
+    "Rfrg_NPI",
+    "HCPCS_CD",
+    "Suplr_Rentl_Ind"
+   ],
+   "status": "passed"
+  },
+  {
+   "year": 2015,
+   "table": "referring_provider_and_service_2015",
+   "rows": 1763952,
+   "source_sha256": "08152c75d5fca8507facbe6a614bfa96659e7655eb6ffd9a894d5c283f564b3e",
+   "gzip_sha256": "00e33bde23c68f283a3049df466f6c47153d175b38193a17b0dee18245820cbd",
+   "full_cell_equality": true,
+   "unique_grain": [
+    "Rfrg_NPI",
+    "HCPCS_CD",
+    "Suplr_Rentl_Ind"
+   ],
+   "status": "passed"
+  },
+  {
+   "year": 2016,
+   "table": "referring_provider_and_service_2016",
+   "rows": 1735818,
+   "source_sha256": "3a7b6890b6e2ca5eea3c15ddf0b1e1710e4d7baddd9b708ebf8ffbf4536e6c0a",
+   "gzip_sha256": "f1763ad2d329360cd79325fbf9e225ebdb1888780f99cd38aabdfeb5047fdefa",
+   "full_cell_equality": true,
+   "unique_grain": [
+    "Rfrg_NPI",
+    "HCPCS_CD",
+    "Suplr_Rentl_Ind"
+   ],
+   "status": "passed"
+  },
+  {
+   "year": 2017,
+   "table": "referring_provider_and_service_2017",
+   "rows": 1644505,
+   "source_sha256": "295bd6c3c7c7491f9fd05149c91e693a9a76453a89402b3eeecdce1b94f649f3",
+   "gzip_sha256": "661931fd0438e38dd2c0f836b94828fb7d0686d0ffefb431fba6fb45887330b7",
+   "full_cell_equality": true,
+   "unique_grain": [
+    "Rfrg_NPI",
+    "HCPCS_CD",
+    "Suplr_Rentl_Ind"
+   ],
+   "status": "passed"
+  },
+  {
+   "year": 2018,
+   "table": "referring_provider_and_service_2018",
+   "rows": 1656180,
+   "source_sha256": "19011eada857915117bd8beb9c7a6dc511b9a9eaaf3ca79e9733c6f7d1a20d6b",
+   "gzip_sha256": "ac60c0e04e5d859e668672a5ee26e7f001d737dfadb3e08f1595268093786cb5",
+   "full_cell_equality": true,
+   "unique_grain": [
+    "Rfrg_NPI",
+    "HCPCS_CD",
+    "Suplr_Rentl_Ind"
+   ],
+   "status": "passed"
+  },
+  {
+   "year": 2019,
+   "table": "referring_provider_and_service_2019",
+   "rows": 1656449,
+   "source_sha256": "4917ec15cbe0da5966b4dcc74dcfb0afe0e66445a5ac324a5be4546d9da5f1e6",
+   "gzip_sha256": "a34227f237785f81dd1f6178838401ba55e5fa55a2c4643235e9a30059a0542e",
+   "full_cell_equality": true,
+   "unique_grain": [
+    "Rfrg_NPI",
+    "HCPCS_CD",
+    "Suplr_Rentl_Ind"
+   ],
+   "status": "passed"
+  },
+  {
+   "year": 2020,
+   "table": "referring_provider_and_service_2020",
+   "rows": 1607435,
+   "source_sha256": "b1eb814537a5418d6ce687864a027ff04c6b101bc0064e910f65234db2c1c6aa",
+   "gzip_sha256": "7ec54120c37b9195ee45bb3d39df04c957420fcd69302b4dd1e56b8c9be87da2",
+   "full_cell_equality": true,
+   "unique_grain": [
+    "Rfrg_NPI",
+    "HCPCS_CD",
+    "Suplr_Rentl_Ind"
+   ],
+   "status": "passed"
+  },
+  {
+   "year": 2021,
+   "table": "referring_provider_and_service_2021",
+   "rows": 1516153,
+   "source_sha256": "630e48fc49480e9e6cd40a8a2bd356ff627d018c6b2ea74f43c06cdd64059a8f",
+   "gzip_sha256": "0f1d6ad332911bf441ea469490cd8d868782af62c2c92cc2eb4405b723098d2f",
+   "full_cell_equality": true,
+   "unique_grain": [
+    "Rfrg_NPI",
+    "HCPCS_CD",
+    "Suplr_Rentl_Ind"
+   ],
+   "status": "passed"
+  },
+  {
+   "year": 2022,
+   "table": "referring_provider_and_service_2022",
+   "rows": 1457378,
+   "source_sha256": "529733aaf78e4d5093c3332b8e1eff8d378f84a44ad8649d64a39409927115a3",
+   "gzip_sha256": "c3f0b2147dbc0373acdb8023edc3fcfb5b4575dda2c92c24195f6ad32ac8cd5a",
+   "full_cell_equality": true,
+   "unique_grain": [
+    "Rfrg_NPI",
+    "HCPCS_CD",
+    "Suplr_Rentl_Ind"
+   ],
+   "status": "passed"
+  },
+  {
+   "year": 2023,
+   "table": "referring_provider_and_service_2023",
+   "rows": 1439587,
+   "source_sha256": "4a8205394ea21e69bd6ff4d1980103540469f514ddc6db5fcd6c74fdb022d28b",
+   "gzip_sha256": "6d47c4a33fa9892e81df5e5357fa85552677c02d628ed1e27c32c86c6d98766c",
+   "full_cell_equality": true,
+   "unique_grain": [
+    "Rfrg_NPI",
+    "HCPCS_CD",
+    "Suplr_Rentl_Ind"
+   ],
+   "status": "passed"
+  },
+  {
+   "year": 2024,
+   "table": "referring_provider_and_service_2024",
+   "rows": 1347255,
+   "source_sha256": "09a335020ced509cff4af7b1fa665fb00048911c9186f5254786a1bbd0ea96c3",
+   "gzip_sha256": "f951825c854a6416027d79429dfafb4a25449d7883797c5e261ce567b9239559",
+   "full_cell_equality": true,
+   "unique_grain": [
+    "Rfrg_NPI",
+    "HCPCS_CD",
+    "Suplr_Rentl_Ind"
+   ],
+   "status": "passed"
+  }
+ ]
+}

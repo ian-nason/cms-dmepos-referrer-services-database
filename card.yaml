@@ -1,0 +1,72 @@
+repo: Nason/cms-dmepos-referrer-services-database
+file: cms-dmepos-referrer-services.duckdb
+pretty_name: CMS DMEPOS Referring Provider & Service Detail, CY2014-2024
+license: other
+license_name: us-government-works-cms-notices
+license_link: https://www.usa.gov/government-works
+tags: [medicare, cms, dmepos, durable-medical-equipment, hcpcs, npi, healthcare, public-data, duckdb]
+size_category: 10M<n<100M
+alias: db
+intro: |
+  Complete official public CMS files of the dataset family "Medicare Durable
+  Medical Equipment, Devices & Supplies - by Referring Provider and Service"
+  for **all 11 calendar years 2014-2024**: 17,615,201 stored rows, one physical
+  table per annual edition (`referring_provider_and_service_2014` ...
+  `_2024`) plus the `referring_provider_and_service` UNION ALL BY NAME view.
+  [Official CMS source](https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-referring-provider-and-service).
+
+  Grain: one row per **referring provider NPI x HCPCS code x rental indicator**
+  (`Rfrg_NPI`, `HCPCS_CD`, `Suplr_Rentl_Ind`), verified unique in every
+  edition. 33 source columns per table are kept as exact VARCHAR copies of the
+  official CSVs (identifiers, blanks and decimal precision preserved), plus
+  row provenance `source_year` and `source_dataset_id` (the CMS data-api
+  dataset UUID). Gzipped source CSVs and SHA-256 receipts are under
+  `sources/`; in-database pins are in `_source_receipts`.
+
+  Units: `Tot_Suplrs` / `Tot_Suplr_Benes` / `Tot_Suplr_Clms` /
+  `Tot_Suplr_Srvcs` are counts of suppliers, beneficiaries, claims and
+  services; the four `Avg_*` columns are average US dollars **per service**
+  (submitted charge, Medicare allowed, Medicare payment, standardized
+  payment), not totals.
+quick_start_sql: |
+  SELECT HCPCS_CD, min(HCPCS_Desc) AS descr,
+         sum(CAST(Tot_Suplr_Srvcs AS BIGINT)) AS services
+  FROM db.referring_provider_and_service_2024
+  WHERE Tot_Suplr_Srvcs <> ''
+  GROUP BY 1 ORDER BY services DESC LIMIT 10;
+footer: |
+  ## Coverage
+
+  CY2014-2024 only (11 annual editions, the complete set published by CMS at
+  build time). No CY2013 edition and no CY2025 detail file exist in the
+  official catalog. These are Original Medicare fee-for-service aggregates
+  prepared by CMS from claims; Medicare Advantage is not included.
+
+  ## Caveats
+
+  - **Suppression and blanks.** CMS suppresses beneficiary counts of 1-10:
+    those cells (and some descriptors) are blank strings (''), never NULL and
+    never zero. Preserve them; do not impute. Summary-level files are prepared
+    before detail suppression, so sums over this detail file need not
+    reconcile with the companion referring-provider summary file.
+  - **All source columns are VARCHAR.** Cast explicitly for arithmetic
+    (blank <> 0). The `Avg_*` dollar columns are per-service averages;
+    multiply by `Tot_Suplr_Srvcs` only as your own analyst-defined estimate.
+  - **Counts are not additive unique populations** across HCPCS codes, years,
+    rental splits or roles: the same beneficiary and supplier appear in many
+    rows. The rental indicator is part of the grain - a HCPCS code can carry
+    both a rental and a non-rental row for the same NPI.
+  - **Edition-aware analysis.** Each year's table is that edition's official
+    revision (editions are revised by CMS over time; the stored
+    `_source_receipts` hashes pin exactly what was ingested).
+
+  ## License and citation
+
+  CMS public use file: a United States government work (public domain,
+  https://www.usa.gov/government-works). CMS requires no endorsement be
+  implied; HCPCS descriptions may embed third-party code-set notices (CPT is
+  not used in this DMEPOS family). Cite: Centers for Medicare & Medicaid
+  Services, "Medicare Durable Medical Equipment, Devices & Supplies - by
+  Referring Provider and Service," data.cms.gov.
+  Build pipeline and documentation:
+  https://github.com/ian-nason/cms-dmepos-referrer-services-database

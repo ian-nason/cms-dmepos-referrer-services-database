@@ -1,0 +1,308 @@
+{
+ "catalog_url": "https://data.cms.gov/data.json",
+ "retrieved_utc": "2026-12-21T04:46:15Z",
+ "catalog_sha256": "cdb8e23fd4884bab8bc9e533ea8c3faaaaade105786e4711756f31feadc10a3c",
+ "catalog_bytes": 18446327,
+ "dataset_title_prefix": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : ",
+ "live_dataset_count": 11,
+ "matches": [
+  {
+   "year": 2014,
+   "table": "referring_provider_and_service_2014",
+   "planned_url": "https://data.cms.gov/sites/default/files/2025-11/d95bdfff-d966-453f-9532-29aaa1055cba/mup_dme_ry25_p05_v20_dy14_rfrhpr.csv",
+   "planned_api_id": "b834498f-158e-4152-9d63-13c946118033",
+   "in_live_catalog": true,
+   "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2014-03-26",
+   "modified": "2025-03-26",
+   "license": null,
+   "identifier": "https://data.cms.gov/data-api/v1/dataset/b834498f-158e-4152-9d63-13c946118033/data-viewer",
+   "temporal": [
+    {
+     "@type": "PeriodOfTime",
+     "startDate": "2014-01-01",
+     "endDate": "2014-12-31"
+    }
+   ],
+   "accrual": "annually",
+   "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2014-03-26",
+   "mediaType": "text/csv",
+   "describedBy": {
+    "@type": "Distribution",
+    "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2014-03-26",
+    "downloadURL": "https://data.cms.gov/data-api/v1/dataset/b834498f-158e-4152-9d63-13c946118033/dictionary",
+    "mediaType": "application/json"
+   }
+  },
+  {
+   "year": 2015,
+   "table": "referring_provider_and_service_2015",
+   "planned_url": "https://data.cms.gov/sites/default/files/2025-11/c1b632a4-5b7c-4edf-acf1-319c76bfccb1/mup_dme_ry25_p05_v20_dy15_rfrhpr.csv",
+   "planned_api_id": "af043480-65c0-436c-bd1b-3e45300a34a7",
+   "in_live_catalog": true,
+   "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2015-03-26",
+   "modified": "2025-03-26",
+   "license": null,
+   "identifier": "https://data.cms.gov/data-api/v1/dataset/af043480-65c0-436c-bd1b-3e45300a34a7/data-viewer",
+   "temporal": [
+    {
+     "@type": "PeriodOfTime",
+     "startDate": "2015-01-01",
+     "endDate": "2015-12-31"
+    }
+   ],
+   "accrual": "annually",
+   "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2015-03-26",
+   "mediaType": "text/csv",
+   "describedBy": {
+    "@type": "Distribution",
+    "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2015-03-26",
+    "downloadURL": "https://data.cms.gov/data-api/v1/dataset/af043480-65c0-436c-bd1b-3e45300a34a7/dictionary",
+    "mediaType": "application/json"
+   }
+  },
+  {
+   "year": 2016,
+   "table": "referring_provider_and_service_2016",
+   "planned_url": "https://data.cms.gov/sites/default/files/2025-11/89f17392-4ff7-4952-ab34-cede8ec1ef45/mup_dme_ry25_p05_v20_dy16_rfrhpr.csv",
+   "planned_api_id": "862a02e8-e97b-41d0-a5d3-8f314db03d62",
+   "in_live_catalog": true,
+   "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2016-03-26",
+   "modified": "2025-03-26",
+   "license": null,
+   "identifier": "https://data.cms.gov/data-api/v1/dataset/862a02e8-e97b-41d0-a5d3-8f314db03d62/data-viewer",
+   "temporal": [
+    {
+     "@type": "PeriodOfTime",
+     "startDate": "2016-01-01",
+     "endDate": "2016-12-31"
+    }
+   ],
+   "accrual": "annually",
+   "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2016-03-26",
+   "mediaType": "text/csv",
+   "describedBy": {
+    "@type": "Distribution",
+    "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2016-03-26",
+    "downloadURL": "https://data.cms.gov/data-api/v1/dataset/862a02e8-e97b-41d0-a5d3-8f314db03d62/dictionary",
+    "mediaType": "application/json"
+   }
+  },
+  {
+   "year": 2017,
+   "table": "referring_provider_and_service_2017",
+   "planned_url": "https://data.cms.gov/sites/default/files/2025-11/e5524438-dd1c-4e8c-b4d6-6da01adb4def/mup_dme_ry25_p05_v20_dy17_rfrhpr.csv",
+   "planned_api_id": "f3d2da82-4383-4c9a-b559-fb94c7d8ddfc",
+   "in_live_catalog": true,
+   "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2017-03-26",
+   "modified": "2025-03-26",
+   "license": null,
+   "identifier": "https://data.cms.gov/data-api/v1/dataset/f3d2da82-4383-4c9a-b559-fb94c7d8ddfc/data-viewer",
+   "temporal": [
+    {
+     "@type": "PeriodOfTime",
+     "startDate": "2017-01-01",
+     "endDate": "2017-12-31"
+    }
+   ],
+   "accrual": "annually",
+   "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2017-03-26",
+   "mediaType": "text/csv",
+   "describedBy": {
+    "@type": "Distribution",
+    "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2017-03-26",
+    "downloadURL": "https://data.cms.gov/data-api/v1/dataset/f3d2da82-4383-4c9a-b559-fb94c7d8ddfc/dictionary",
+    "mediaType": "application/json"
+   }
+  },
+  {
+   "year": 2018,
+   "table": "referring_provider_and_service_2018",
+   "planned_url": "https://data.cms.gov/sites/default/files/2025-11/28b8d437-63b7-41db-81df-27888404b3ae/mup_dme_ry25_p05_v20_dy18_rfrhpr.csv",
+   "planned_api_id": "55290cc6-c6e9-41e3-9896-dc8c4a35daf7",
+   "in_live_catalog": true,
+   "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2018-03-26",
+   "modified": "2025-03-26",
+   "license": null,
+   "identifier": "https://data.cms.gov/data-api/v1/dataset/55290cc6-c6e9-41e3-9896-dc8c4a35daf7/data-viewer",
+   "temporal": [
+    {
+     "@type": "PeriodOfTime",
+     "startDate": "2018-01-01",
+     "endDate": "2018-12-31"
+    }
+   ],
+   "accrual": "annually",
+   "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2018-03-26",
+   "mediaType": "text/csv",
+   "describedBy": {
+    "@type": "Distribution",
+    "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2018-03-26",
+    "downloadURL": "https://data.cms.gov/data-api/v1/dataset/55290cc6-c6e9-41e3-9896-dc8c4a35daf7/dictionary",
+    "mediaType": "application/json"
+   }
+  },
+  {
+   "year": 2019,
+   "table": "referring_provider_and_service_2019",
+   "planned_url": "https://data.cms.gov/sites/default/files/2025-11/cc1e7411-049a-4431-ae0e-05b849971e14/mup_dme_ry25_p05_v20_dy19_rfrhpr.csv",
+   "planned_api_id": "eb0019f6-791d-4065-ae4e-4761d2f6c9f2",
+   "in_live_catalog": true,
+   "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2019-03-26",
+   "modified": "2025-03-26",
+   "license": null,
+   "identifier": "https://data.cms.gov/data-api/v1/dataset/eb0019f6-791d-4065-ae4e-4761d2f6c9f2/data-viewer",
+   "temporal": [
+    {
+     "@type": "PeriodOfTime",
+     "startDate": "2019-01-01",
+     "endDate": "2019-12-31"
+    }
+   ],
+   "accrual": "annually",
+   "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2019-03-26",
+   "mediaType": "text/csv",
+   "describedBy": {
+    "@type": "Distribution",
+    "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2019-03-26",
+    "downloadURL": "https://data.cms.gov/data-api/v1/dataset/eb0019f6-791d-4065-ae4e-4761d2f6c9f2/dictionary",
+    "mediaType": "application/json"
+   }
+  },
+  {
+   "year": 2020,
+   "table": "referring_provider_and_service_2020",
+   "planned_url": "https://data.cms.gov/sites/default/files/2025-11/2b688191-01aa-47b3-913c-f41528db9985/mup_dme_ry25_p05_v20_dy20_rfrhpr.csv",
+   "planned_api_id": "323df359-ceac-4525-a350-e2cd9eb128fe",
+   "in_live_catalog": true,
+   "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2020-03-26",
+   "modified": "2025-03-26",
+   "license": null,
+   "identifier": "https://data.cms.gov/data-api/v1/dataset/323df359-ceac-4525-a350-e2cd9eb128fe/data-viewer",
+   "temporal": [
+    {
+     "@type": "PeriodOfTime",
+     "startDate": "2020-01-01",
+     "endDate": "2020-12-31"
+    }
+   ],
+   "accrual": "annually",
+   "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2020-03-26",
+   "mediaType": "text/csv",
+   "describedBy": {
+    "@type": "Distribution",
+    "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2020-03-26",
+    "downloadURL": "https://data.cms.gov/data-api/v1/dataset/323df359-ceac-4525-a350-e2cd9eb128fe/dictionary",
+    "mediaType": "application/json"
+   }
+  },
+  {
+   "year": 2021,
+   "table": "referring_provider_and_service_2021",
+   "planned_url": "https://data.cms.gov/sites/default/files/2025-11/51c0118b-2d23-4289-a9cf-4f0b5338290f/mup_dme_ry25_p05_v20_dy21_rfrhpr.csv",
+   "planned_api_id": "46ae675c-bc81-40ca-aa79-64da1c1ec9d9",
+   "in_live_catalog": true,
+   "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2021-03-26",
+   "modified": "2025-03-26",
+   "license": null,
+   "identifier": "https://data.cms.gov/data-api/v1/dataset/46ae675c-bc81-40ca-aa79-64da1c1ec9d9/data-viewer",
+   "temporal": [
+    {
+     "@type": "PeriodOfTime",
+     "startDate": "2021-01-01",
+     "endDate": "2021-12-31"
+    }
+   ],
+   "accrual": "annually",
+   "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2021-03-26",
+   "mediaType": "text/csv",
+   "describedBy": {
+    "@type": "Distribution",
+    "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2021-03-26",
+    "downloadURL": "https://data.cms.gov/data-api/v1/dataset/46ae675c-bc81-40ca-aa79-64da1c1ec9d9/dictionary",
+    "mediaType": "application/json"
+   }
+  },
+  {
+   "year": 2022,
+   "table": "referring_provider_and_service_2022",
+   "planned_url": "https://data.cms.gov/sites/default/files/2025-11/966e2f4d-a7e0-4347-8b15-eb04f54d0a7f/mup_dme_ry25_p05_v20_dy22_rfrhpr.csv",
+   "planned_api_id": "0dd53b4b-67ba-48c7-b8fa-fecbdfc83b70",
+   "in_live_catalog": true,
+   "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2022-03-26",
+   "modified": "2025-03-26",
+   "license": null,
+   "identifier": "https://data.cms.gov/data-api/v1/dataset/0dd53b4b-67ba-48c7-b8fa-fecbdfc83b70/data-viewer",
+   "temporal": [
+    {
+     "@type": "PeriodOfTime",
+     "startDate": "2022-01-01",
+     "endDate": "2022-12-31"
+    }
+   ],
+   "accrual": "annually",
+   "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2022-03-26",
+   "mediaType": "text/csv",
+   "describedBy": {
+    "@type": "Distribution",
+    "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2022-03-26",
+    "downloadURL": "https://data.cms.gov/data-api/v1/dataset/0dd53b4b-67ba-48c7-b8fa-fecbdfc83b70/dictionary",
+    "mediaType": "application/json"
+   }
+  },
+  {
+   "year": 2023,
+   "table": "referring_provider_and_service_2023",
+   "planned_url": "https://data.cms.gov/sites/default/files/2025-06/959bcd27-4371-416d-bf8a-9d0537359a41/mup_dme_ry25_p05_v10_dy23_rfrhpr.csv",
+   "planned_api_id": "cee6e54c-f067-4e07-88f4-16214c016825",
+   "in_live_catalog": true,
+   "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2023-01-01",
+   "modified": "2025-09-09",
+   "license": null,
+   "identifier": "https://data.cms.gov/data-api/v1/dataset/cee6e54c-f067-4e07-88f4-16214c016825/data-viewer",
+   "temporal": [
+    {
+     "@type": "PeriodOfTime",
+     "startDate": "2023-01-01",
+     "endDate": "2023-12-31"
+    }
+   ],
+   "accrual": "annually",
+   "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2023-01-01",
+   "mediaType": "text/csv",
+   "describedBy": {
+    "@type": "Distribution",
+    "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2023-01-01",
+    "downloadURL": "https://data.cms.gov/data-api/v1/dataset/cee6e54c-f067-4e07-88f4-16214c016825/dictionary",
+    "mediaType": "application/json"
+   }
+  },
+  {
+   "year": 2024,
+   "table": "referring_provider_and_service_2024",
+   "planned_url": "https://data.cms.gov/sites/default/files/2026-07/1ae6eac7-c8a5-4f1c-a82e-617f4bb65a5f/mup_dme_ry26_p05_v10_dy24_rfrhpr.csv",
+   "planned_api_id": "dac96878-a0ee-4cca-8082-a8e11f6ac7ed",
+   "in_live_catalog": true,
+   "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2024-01-01",
+   "modified": "2026-07-23",
+   "license": null,
+   "identifier": "https://data.cms.gov/data-api/v1/dataset/86b4807a-d63a-44be-bfdf-ffd398d5e623/data-viewer",
+   "temporal": [
+    {
+     "@type": "PeriodOfTime",
+     "startDate": "2024-01-01",
+     "endDate": "2024-12-31"
+    }
+   ],
+   "accrual": "annually",
+   "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2024-01-01",
+   "mediaType": "text/csv",
+   "describedBy": {
+    "@type": "Distribution",
+    "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2024-01-01",
+    "downloadURL": "https://data.cms.gov/data-api/v1/dataset/dac96878-a0ee-4cca-8082-a8e11f6ac7ed/dictionary",
+    "mediaType": "application/json"
+   }
+  }
+ ],
+ "all_planned_urls_in_live_catalog": true
+}

@@ -140,14 +140,37 @@ def _other_large_jobs() -> list[str]:
             continue
         if "pgrep" in cmd or "grep" in cmd:
             continue
+        if _is_shared_slot(pid, cmd):   # cooperative shared-slot lane (census-cbp)
+            continue
         jobs.append(line.strip())
     return jobs
 
 
+def _is_shared_slot(pid: str, cmd: str) -> bool:
+    """A job that has opted into slot sharing (DATAPOND_SHARE_SLOT=1) is not a
+    blocker; the >=4 GiB memory gate still applies to every check."""
+    if "DATAPOND_SHARE_SLOT=1" in cmd:
+        return True
+    try:
+        env = Path(f"/proc/{pid}/environ").read_bytes()
+    except OSError:
+        return False
+    return b"DATAPOND_SHARE_SLOT=1" in env
+
+
 def _foreign_markers(workdir: Path) -> list[str]:
     own = str(workdir)
-    return [m for m in glob.glob(str(RUN_DIR / "*" / MARKER_NAME))
-            if not m.startswith(own) and "dme-history" not in m]
+    found = []
+    for m in glob.glob(str(RUN_DIR / "*" / MARKER_NAME)):
+        if m.startswith(own) or "dme-history" in m:
+            continue
+        try:
+            if "shared-slot" in Path(m).read_text(errors="replace"):
+                continue                 # cooperative shared-slot lane
+        except OSError:
+            pass
+        found.append(m)
+    return found
 
 
 def wait_for_slot(workdir: Path, log, *, max_wait_s: int = 3600, poll_s: int = 120) -> None:
@@ -172,7 +195,24 @@ def wait_for_slot(workdir: Path, log, *, max_wait_s: int = 3600, poll_s: int = 1
 # ---------------------------------------------------------------------------
 # per-edition pipeline
 
-def download(item: dict, raw_dir: Path, log) -> tuple[Path, dict]:
+def download(item: dict, raw_dir: Path, log, attempts: int = 4) -> tuple[Path, dict]:
+    """Bounded retry around transient network failures (fresh download each try;
+    partial files are never resumed, and SystemExit gates are never retried)."""
+    part = raw_dir / (item["table"] + ".partial")
+    for i in range(1, attempts + 1):
+        try:
+            return _download_once(item, raw_dir, log)
+        except (requests.exceptions.RequestException, OSError) as exc:
+            part.unlink(missing_ok=True)
+            if i == attempts:
+                raise
+            log(f"download attempt {i}/{attempts} failed ({type(exc).__name__}: {exc}); "
+                f"retrying in 60s")
+            time.sleep(60)
+    raise AssertionError("unreachable")
+
+
+def _download_once(item: dict, raw_dir: Path, log) -> tuple[Path, dict]:
     target = raw_dir / (item["table"] + ".csv")
     part = raw_dir / (item["table"] + ".partial")
     if part.exists():

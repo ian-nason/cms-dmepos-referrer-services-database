@@ -60,6 +60,19 @@ footer: |
     revision (editions are revised by CMS over time; the stored
     `_source_receipts` hashes pin exactly what was ingested).
 
+  ## Related DMEPOS releases (same catalog, same conventions)
+
+  - [`Nason/cms-dmepos-referrers-database`](https://huggingface.co/datasets/Nason/cms-dmepos-referrers-database)
+    — referring-provider **summary** files CY2014-2024 (one row per NPI; join on `Rfrg_NPI`).
+  - [`Nason/cms-dmepos-supplier-services-database`](https://huggingface.co/datasets/Nason/cms-dmepos-supplier-services-database)
+    — supplier x HCPCS **detail** CY2014-2024 (join on `HCPCS_Cd`).
+  - [`Nason/cms-dmepos-suppliers-database`](https://huggingface.co/datasets/Nason/cms-dmepos-suppliers-database)
+    — supplier summary files CY2014-2024.
+  - [`Nason/cms-dmepos-geography-database`](https://huggingface.co/datasets/Nason/cms-dmepos-geography-database)
+    — geography/HCPCS summaries CY2014-2024.
+  - [`Nason/cms-dmepos-fees-history-database`](https://huggingface.co/datasets/Nason/cms-dmepos-fees-history-database)
+    — historical DMEPOS fee schedules 1998-2026 (join on HCPCS code + year).
+
   ## License and citation
 
   CMS public use file: a United States government work (public domain,

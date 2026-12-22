@@ -1,0 +1,11 @@
+{
+ "url": "https://data.cms.gov/sites/default/files/2025-11/c1b632a4-5b7c-4edf-acf1-319c76bfccb1/mup_dme_ry25_p05_v20_dy15_rfrhpr.csv",
+ "bytes": 722765834,
+ "sha256": "08152c75d5fca8507facbe6a614bfa96659e7655eb6ffd9a894d5c283f564b3e",
+ "retrieved_utc": "2026-12-22T00:05:52Z",
+ "completed_utc": "2026-12-22T00:06:14Z",
+ "nov29_source_sha256": "08152c75d5fca8507facbe6a614bfa96659e7655eb6ffd9a894d5c283f564b3e",
+ "matches_nov29": true,
+ "gzip_sha256": "9bf4de784b3d6ba3a6b705af673282e2dde68c27cc17bf34b6d47bc0d987a5d6",
+ "gzip_bytes": 92551370
+}

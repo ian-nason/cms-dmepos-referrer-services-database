@@ -1,0 +1,20 @@
+{
+ "total_rows": 17615201,
+ "anchor_rows": 17615201,
+ "matches_anchor": true,
+ "per_table_rows": {
+  "referring_provider_and_service_2014": 1790489,
+  "referring_provider_and_service_2015": 1763952,
+  "referring_provider_and_service_2016": 1735818,
+  "referring_provider_and_service_2017": 1644505,
+  "referring_provider_and_service_2018": 1656180,
+  "referring_provider_and_service_2019": 1656449,
+  "referring_provider_and_service_2020": 1607435,
+  "referring_provider_and_service_2021": 1516153,
+  "referring_provider_and_service_2022": 1457378,
+  "referring_provider_and_service_2023": 1439587,
+  "referring_provider_and_service_2024": 1347255
+ },
+ "family_view": "referring_provider_and_service",
+ "finalized_utc": "2026-12-22T00:27:52Z"
+}

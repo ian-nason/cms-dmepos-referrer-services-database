@@ -1,0 +1,17 @@
+{
+ "checked_utc": "2026-12-22T00:29:02Z",
+ "note": "each sources/<table>.csv.gz decompresses to the pinned raw CSV sha256/bytes",
+ "per_year_ok": {
+  "2014": true,
+  "2015": true,
+  "2016": true,
+  "2017": true,
+  "2018": true,
+  "2019": true,
+  "2020": true,
+  "2021": true,
+  "2022": true,
+  "2023": true,
+  "2024": true
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "revision": "7b0dfed2d43a5d91ff8feec7455920633d403be1",
+ "methods": {
+  "plan.json": "git-blob-sha1",
+  "sources/referring_provider_and_service_2014.csv.gz": "lfs-sha256",
+  "sources/referring_provider_and_service_2014.json": "git-blob-sha1",
+  "sources/referring_provider_and_service_2015.csv.gz": "lfs-sha256",
+  "sources/referring_provider_and_service_2015.json": "git-blob-sha1",
+  "sources/referring_provider_and_service_2016.csv.gz": "lfs-sha256",
+  "sources/referring_provider_and_service_2016.json": "git-blob-sha1",
+  "sources/referring_provider_and_service_2017.csv.gz": "lfs-sha256",
+  "sources/referring_provider_and_service_2017.json": "git-blob-sha1",
+  "sources/referring_provider_and_service_2018.csv.gz": "lfs-sha256",
+  "sources/referring_provider_and_service_2018.json": "git-blob-sha1",
+  "sources/referring_provider_and_service_2019.csv.gz": "lfs-sha256",
+  "sources/referring_provider_and_service_2019.json": "git-blob-sha1",
+  "sources/referring_provider_and_service_2020.csv.gz": "lfs-sha256",
+  "sources/referring_provider_and_service_2020.json": "git-blob-sha1",
+  "sources/referring_provider_and_service_2021.csv.gz": "lfs-sha256",
+  "sources/referring_provider_and_service_2021.json": "git-blob-sha1",
+  "sources/referring_provider_and_service_2022.csv.gz": "lfs-sha256",
+  "sources/referring_provider_and_service_2022.json": "git-blob-sha1",
+  "sources/referring_provider_and_service_2023.csv.gz": "lfs-sha256",
+  "sources/referring_provider_and_service_2023.json": "git-blob-sha1",
+  "sources/referring_provider_and_service_2024.csv.gz": "lfs-sha256",
+  "sources/referring_provider_and_service_2024.json": "git-blob-sha1"
+ }
+}

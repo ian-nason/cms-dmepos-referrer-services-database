@@ -1,0 +1,523 @@
+{
+  "attach_file": "cms-dmepos-referrer-services.duckdb",
+  "build": {
+    "built_at": "2026-12-22T00:27:52Z",
+    "command": "build_database.py --workdir /home/inason/datapond-scratch/run-20261221-fable/dme-history --all --finalize --build-receipt-out evidence/build-receipt.json",
+    "environment": "python 3.12.3, duckdb 1.5.1, Linux x86_64",
+    "git_commit": "b6888276e78e5f54652611b8b319b38f3a19c72b"
+  },
+  "coverage": {
+    "data_date_range": "CY2014..CY2024 (11 annual editions)",
+    "last_rebuilt": "2026-12-22"
+  },
+  "dataset_id": "cms-dmepos-referrer-services",
+  "dictionary_file": "DICTIONARY.md",
+  "files": [
+    {
+      "bytes": 1130115072,
+      "name": "cms-dmepos-referrer-services.duckdb",
+      "role": "database",
+      "sha256": "82cbf53a70f859df7de67d6e7f5ba52a8a275b313e2488b3854623a0f46e2900"
+    },
+    {
+      "bytes": 26947,
+      "name": "DICTIONARY.md",
+      "role": "dictionary",
+      "sha256": "8d7ff96e58c6ce5584fd2c7d1e8be40d3bc0b181c31d086c0872d63d0fd2a8bf"
+    }
+  ],
+  "hf_repo": "Nason/cms-dmepos-referrer-services-database",
+  "manifest_version": 1,
+  "publication": {
+    "command": "tools/publish.py --db /home/inason/datapond-scratch/run-20261221-fable/dme-history/data/cms-dmepos-referrer-services.duckdb",
+    "environment": "python 3.12.3, duckdb 1.5.1, Linux x86_64",
+    "git_commit": "67905711ef277b8a5a42e49d9acdb2a3e4c36151",
+    "published_at": "2026-12-22T00:30:49Z"
+  },
+  "rights": {
+    "license": "other",
+    "license_link": "https://www.usa.gov/government-works",
+    "license_name": "us-government-works-cms-notices"
+  },
+  "schema": {
+    "table_rows": {
+      "referring_provider_and_service_2014": 1790489,
+      "referring_provider_and_service_2015": 1763952,
+      "referring_provider_and_service_2016": 1735818,
+      "referring_provider_and_service_2017": 1644505,
+      "referring_provider_and_service_2018": 1656180,
+      "referring_provider_and_service_2019": 1656449,
+      "referring_provider_and_service_2020": 1607435,
+      "referring_provider_and_service_2021": 1516153,
+      "referring_provider_and_service_2022": 1457378,
+      "referring_provider_and_service_2023": 1439587,
+      "referring_provider_and_service_2024": 1347255
+    },
+    "tables": 11,
+    "total_rows": 17615201
+  },
+  "sources": {
+    "catalog": {
+      "all_planned_urls_in_live_catalog": true,
+      "catalog_bytes": 18446327,
+      "catalog_sha256": "cdb8e23fd4884bab8bc9e533ea8c3faaaaade105786e4711756f31feadc10a3c",
+      "catalog_url": "https://data.cms.gov/data.json",
+      "dataset_title_prefix": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : ",
+      "live_dataset_count": 11,
+      "matches": [
+        {
+          "accrual": "annually",
+          "describedBy": {
+            "@type": "Distribution",
+            "downloadURL": "https://data.cms.gov/data-api/v1/dataset/b834498f-158e-4152-9d63-13c946118033/dictionary",
+            "mediaType": "application/json",
+            "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2014-03-26"
+          },
+          "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2014-03-26",
+          "identifier": "https://data.cms.gov/data-api/v1/dataset/b834498f-158e-4152-9d63-13c946118033/data-viewer",
+          "in_live_catalog": true,
+          "license": null,
+          "mediaType": "text/csv",
+          "modified": "2025-03-26",
+          "planned_api_id": "b834498f-158e-4152-9d63-13c946118033",
+          "planned_url": "https://data.cms.gov/sites/default/files/2025-11/d95bdfff-d966-453f-9532-29aaa1055cba/mup_dme_ry25_p05_v20_dy14_rfrhpr.csv",
+          "table": "referring_provider_and_service_2014",
+          "temporal": [
+            {
+              "@type": "PeriodOfTime",
+              "endDate": "2014-12-31",
+              "startDate": "2014-01-01"
+            }
+          ],
+          "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2014-03-26",
+          "year": 2014
+        },
+        {
+          "accrual": "annually",
+          "describedBy": {
+            "@type": "Distribution",
+            "downloadURL": "https://data.cms.gov/data-api/v1/dataset/af043480-65c0-436c-bd1b-3e45300a34a7/dictionary",
+            "mediaType": "application/json",
+            "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2015-03-26"
+          },
+          "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2015-03-26",
+          "identifier": "https://data.cms.gov/data-api/v1/dataset/af043480-65c0-436c-bd1b-3e45300a34a7/data-viewer",
+          "in_live_catalog": true,
+          "license": null,
+          "mediaType": "text/csv",
+          "modified": "2025-03-26",
+          "planned_api_id": "af043480-65c0-436c-bd1b-3e45300a34a7",
+          "planned_url": "https://data.cms.gov/sites/default/files/2025-11/c1b632a4-5b7c-4edf-acf1-319c76bfccb1/mup_dme_ry25_p05_v20_dy15_rfrhpr.csv",
+          "table": "referring_provider_and_service_2015",
+          "temporal": [
+            {
+              "@type": "PeriodOfTime",
+              "endDate": "2015-12-31",
+              "startDate": "2015-01-01"
+            }
+          ],
+          "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2015-03-26",
+          "year": 2015
+        },
+        {
+          "accrual": "annually",
+          "describedBy": {
+            "@type": "Distribution",
+            "downloadURL": "https://data.cms.gov/data-api/v1/dataset/862a02e8-e97b-41d0-a5d3-8f314db03d62/dictionary",
+            "mediaType": "application/json",
+            "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2016-03-26"
+          },
+          "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2016-03-26",
+          "identifier": "https://data.cms.gov/data-api/v1/dataset/862a02e8-e97b-41d0-a5d3-8f314db03d62/data-viewer",
+          "in_live_catalog": true,
+          "license": null,
+          "mediaType": "text/csv",
+          "modified": "2025-03-26",
+          "planned_api_id": "862a02e8-e97b-41d0-a5d3-8f314db03d62",
+          "planned_url": "https://data.cms.gov/sites/default/files/2025-11/89f17392-4ff7-4952-ab34-cede8ec1ef45/mup_dme_ry25_p05_v20_dy16_rfrhpr.csv",
+          "table": "referring_provider_and_service_2016",
+          "temporal": [
+            {
+              "@type": "PeriodOfTime",
+              "endDate": "2016-12-31",
+              "startDate": "2016-01-01"
+            }
+          ],
+          "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2016-03-26",
+          "year": 2016
+        },
+        {
+          "accrual": "annually",
+          "describedBy": {
+            "@type": "Distribution",
+            "downloadURL": "https://data.cms.gov/data-api/v1/dataset/f3d2da82-4383-4c9a-b559-fb94c7d8ddfc/dictionary",
+            "mediaType": "application/json",
+            "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2017-03-26"
+          },
+          "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2017-03-26",
+          "identifier": "https://data.cms.gov/data-api/v1/dataset/f3d2da82-4383-4c9a-b559-fb94c7d8ddfc/data-viewer",
+          "in_live_catalog": true,
+          "license": null,
+          "mediaType": "text/csv",
+          "modified": "2025-03-26",
+          "planned_api_id": "f3d2da82-4383-4c9a-b559-fb94c7d8ddfc",
+          "planned_url": "https://data.cms.gov/sites/default/files/2025-11/e5524438-dd1c-4e8c-b4d6-6da01adb4def/mup_dme_ry25_p05_v20_dy17_rfrhpr.csv",
+          "table": "referring_provider_and_service_2017",
+          "temporal": [
+            {
+              "@type": "PeriodOfTime",
+              "endDate": "2017-12-31",
+              "startDate": "2017-01-01"
+            }
+          ],
+          "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2017-03-26",
+          "year": 2017
+        },
+        {
+          "accrual": "annually",
+          "describedBy": {
+            "@type": "Distribution",
+            "downloadURL": "https://data.cms.gov/data-api/v1/dataset/55290cc6-c6e9-41e3-9896-dc8c4a35daf7/dictionary",
+            "mediaType": "application/json",
+            "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2018-03-26"
+          },
+          "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2018-03-26",
+          "identifier": "https://data.cms.gov/data-api/v1/dataset/55290cc6-c6e9-41e3-9896-dc8c4a35daf7/data-viewer",
+          "in_live_catalog": true,
+          "license": null,
+          "mediaType": "text/csv",
+          "modified": "2025-03-26",
+          "planned_api_id": "55290cc6-c6e9-41e3-9896-dc8c4a35daf7",
+          "planned_url": "https://data.cms.gov/sites/default/files/2025-11/28b8d437-63b7-41db-81df-27888404b3ae/mup_dme_ry25_p05_v20_dy18_rfrhpr.csv",
+          "table": "referring_provider_and_service_2018",
+          "temporal": [
+            {
+              "@type": "PeriodOfTime",
+              "endDate": "2018-12-31",
+              "startDate": "2018-01-01"
+            }
+          ],
+          "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2018-03-26",
+          "year": 2018
+        },
+        {
+          "accrual": "annually",
+          "describedBy": {
+            "@type": "Distribution",
+            "downloadURL": "https://data.cms.gov/data-api/v1/dataset/eb0019f6-791d-4065-ae4e-4761d2f6c9f2/dictionary",
+            "mediaType": "application/json",
+            "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2019-03-26"
+          },
+          "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2019-03-26",
+          "identifier": "https://data.cms.gov/data-api/v1/dataset/eb0019f6-791d-4065-ae4e-4761d2f6c9f2/data-viewer",
+          "in_live_catalog": true,
+          "license": null,
+          "mediaType": "text/csv",
+          "modified": "2025-03-26",
+          "planned_api_id": "eb0019f6-791d-4065-ae4e-4761d2f6c9f2",
+          "planned_url": "https://data.cms.gov/sites/default/files/2025-11/cc1e7411-049a-4431-ae0e-05b849971e14/mup_dme_ry25_p05_v20_dy19_rfrhpr.csv",
+          "table": "referring_provider_and_service_2019",
+          "temporal": [
+            {
+              "@type": "PeriodOfTime",
+              "endDate": "2019-12-31",
+              "startDate": "2019-01-01"
+            }
+          ],
+          "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2019-03-26",
+          "year": 2019
+        },
+        {
+          "accrual": "annually",
+          "describedBy": {
+            "@type": "Distribution",
+            "downloadURL": "https://data.cms.gov/data-api/v1/dataset/323df359-ceac-4525-a350-e2cd9eb128fe/dictionary",
+            "mediaType": "application/json",
+            "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2020-03-26"
+          },
+          "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2020-03-26",
+          "identifier": "https://data.cms.gov/data-api/v1/dataset/323df359-ceac-4525-a350-e2cd9eb128fe/data-viewer",
+          "in_live_catalog": true,
+          "license": null,
+          "mediaType": "text/csv",
+          "modified": "2025-03-26",
+          "planned_api_id": "323df359-ceac-4525-a350-e2cd9eb128fe",
+          "planned_url": "https://data.cms.gov/sites/default/files/2025-11/2b688191-01aa-47b3-913c-f41528db9985/mup_dme_ry25_p05_v20_dy20_rfrhpr.csv",
+          "table": "referring_provider_and_service_2020",
+          "temporal": [
+            {
+              "@type": "PeriodOfTime",
+              "endDate": "2020-12-31",
+              "startDate": "2020-01-01"
+            }
+          ],
+          "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2020-03-26",
+          "year": 2020
+        },
+        {
+          "accrual": "annually",
+          "describedBy": {
+            "@type": "Distribution",
+            "downloadURL": "https://data.cms.gov/data-api/v1/dataset/46ae675c-bc81-40ca-aa79-64da1c1ec9d9/dictionary",
+            "mediaType": "application/json",
+            "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2021-03-26"
+          },
+          "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2021-03-26",
+          "identifier": "https://data.cms.gov/data-api/v1/dataset/46ae675c-bc81-40ca-aa79-64da1c1ec9d9/data-viewer",
+          "in_live_catalog": true,
+          "license": null,
+          "mediaType": "text/csv",
+          "modified": "2025-03-26",
+          "planned_api_id": "46ae675c-bc81-40ca-aa79-64da1c1ec9d9",
+          "planned_url": "https://data.cms.gov/sites/default/files/2025-11/51c0118b-2d23-4289-a9cf-4f0b5338290f/mup_dme_ry25_p05_v20_dy21_rfrhpr.csv",
+          "table": "referring_provider_and_service_2021",
+          "temporal": [
+            {
+              "@type": "PeriodOfTime",
+              "endDate": "2021-12-31",
+              "startDate": "2021-01-01"
+            }
+          ],
+          "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2021-03-26",
+          "year": 2021
+        },
+        {
+          "accrual": "annually",
+          "describedBy": {
+            "@type": "Distribution",
+            "downloadURL": "https://data.cms.gov/data-api/v1/dataset/0dd53b4b-67ba-48c7-b8fa-fecbdfc83b70/dictionary",
+            "mediaType": "application/json",
+            "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2022-03-26"
+          },
+          "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2022-03-26",
+          "identifier": "https://data.cms.gov/data-api/v1/dataset/0dd53b4b-67ba-48c7-b8fa-fecbdfc83b70/data-viewer",
+          "in_live_catalog": true,
+          "license": null,
+          "mediaType": "text/csv",
+          "modified": "2025-03-26",
+          "planned_api_id": "0dd53b4b-67ba-48c7-b8fa-fecbdfc83b70",
+          "planned_url": "https://data.cms.gov/sites/default/files/2025-11/966e2f4d-a7e0-4347-8b15-eb04f54d0a7f/mup_dme_ry25_p05_v20_dy22_rfrhpr.csv",
+          "table": "referring_provider_and_service_2022",
+          "temporal": [
+            {
+              "@type": "PeriodOfTime",
+              "endDate": "2022-12-31",
+              "startDate": "2022-01-01"
+            }
+          ],
+          "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2022-03-26",
+          "year": 2022
+        },
+        {
+          "accrual": "annually",
+          "describedBy": {
+            "@type": "Distribution",
+            "downloadURL": "https://data.cms.gov/data-api/v1/dataset/cee6e54c-f067-4e07-88f4-16214c016825/dictionary",
+            "mediaType": "application/json",
+            "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2023-01-01"
+          },
+          "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2023-01-01",
+          "identifier": "https://data.cms.gov/data-api/v1/dataset/cee6e54c-f067-4e07-88f4-16214c016825/data-viewer",
+          "in_live_catalog": true,
+          "license": null,
+          "mediaType": "text/csv",
+          "modified": "2025-09-09",
+          "planned_api_id": "cee6e54c-f067-4e07-88f4-16214c016825",
+          "planned_url": "https://data.cms.gov/sites/default/files/2025-06/959bcd27-4371-416d-bf8a-9d0537359a41/mup_dme_ry25_p05_v10_dy23_rfrhpr.csv",
+          "table": "referring_provider_and_service_2023",
+          "temporal": [
+            {
+              "@type": "PeriodOfTime",
+              "endDate": "2023-12-31",
+              "startDate": "2023-01-01"
+            }
+          ],
+          "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2023-01-01",
+          "year": 2023
+        },
+        {
+          "accrual": "annually",
+          "describedBy": {
+            "@type": "Distribution",
+            "downloadURL": "https://data.cms.gov/data-api/v1/dataset/dac96878-a0ee-4cca-8082-a8e11f6ac7ed/dictionary",
+            "mediaType": "application/json",
+            "title": "Data dictionary for Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2024-01-01"
+          },
+          "dist_title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2024-01-01",
+          "identifier": "https://data.cms.gov/data-api/v1/dataset/86b4807a-d63a-44be-bfdf-ffd398d5e623/data-viewer",
+          "in_live_catalog": true,
+          "license": null,
+          "mediaType": "text/csv",
+          "modified": "2026-07-23",
+          "planned_api_id": "dac96878-a0ee-4cca-8082-a8e11f6ac7ed",
+          "planned_url": "https://data.cms.gov/sites/default/files/2026-07/1ae6eac7-c8a5-4f1c-a82e-617f4bb65a5f/mup_dme_ry26_p05_v10_dy24_rfrhpr.csv",
+          "table": "referring_provider_and_service_2024",
+          "temporal": [
+            {
+              "@type": "PeriodOfTime",
+              "endDate": "2024-12-31",
+              "startDate": "2024-01-01"
+            }
+          ],
+          "title": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2024-01-01",
+          "year": 2024
+        }
+      ],
+      "retrieved_utc": "2026-12-21T04:46:15Z"
+    },
+    "dataset_family": "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service",
+    "files": [
+      {
+        "api_id": "b834498f-158e-4152-9d63-13c946118033",
+        "csv_bytes": 733120124,
+        "csv_sha256": "1b89535c70db5a7aa0e972c5d13d81a9c6ddcc2890bb422f5547a43dbcfe4cd7",
+        "gzip_bytes": 92862704,
+        "gzip_sha256": "3633683d94de3bdd4f837dd5a37bbc0aec696a6f267fd2fab65fbddc459787c6",
+        "path_in_repo": "sources/referring_provider_and_service_2014.csv.gz",
+        "retrieved_utc": "2026-12-21T10:00:19Z",
+        "table": "referring_provider_and_service_2014",
+        "url": "https://data.cms.gov/sites/default/files/2025-11/d95bdfff-d966-453f-9532-29aaa1055cba/mup_dme_ry25_p05_v20_dy14_rfrhpr.csv",
+        "year": 2014
+      },
+      {
+        "api_id": "af043480-65c0-436c-bd1b-3e45300a34a7",
+        "csv_bytes": 722765834,
+        "csv_sha256": "08152c75d5fca8507facbe6a614bfa96659e7655eb6ffd9a894d5c283f564b3e",
+        "gzip_bytes": 92551370,
+        "gzip_sha256": "9bf4de784b3d6ba3a6b705af673282e2dde68c27cc17bf34b6d47bc0d987a5d6",
+        "path_in_repo": "sources/referring_provider_and_service_2015.csv.gz",
+        "retrieved_utc": "2026-12-22T00:05:52Z",
+        "table": "referring_provider_and_service_2015",
+        "url": "https://data.cms.gov/sites/default/files/2025-11/c1b632a4-5b7c-4edf-acf1-319c76bfccb1/mup_dme_ry25_p05_v20_dy15_rfrhpr.csv",
+        "year": 2015
+      },
+      {
+        "api_id": "862a02e8-e97b-41d0-a5d3-8f314db03d62",
+        "csv_bytes": 719320075,
+        "csv_sha256": "3a7b6890b6e2ca5eea3c15ddf0b1e1710e4d7baddd9b708ebf8ffbf4536e6c0a",
+        "gzip_bytes": 95088977,
+        "gzip_sha256": "4cd806ce12f097ba41f63b790d75c8c649dcd5534449ba578ec721fe0fcb058f",
+        "path_in_repo": "sources/referring_provider_and_service_2016.csv.gz",
+        "retrieved_utc": "2026-12-22T00:21:12Z",
+        "table": "referring_provider_and_service_2016",
+        "url": "https://data.cms.gov/sites/default/files/2025-11/89f17392-4ff7-4952-ab34-cede8ec1ef45/mup_dme_ry25_p05_v20_dy16_rfrhpr.csv",
+        "year": 2016
+      },
+      {
+        "api_id": "f3d2da82-4383-4c9a-b559-fb94c7d8ddfc",
+        "csv_bytes": 679847986,
+        "csv_sha256": "295bd6c3c7c7491f9fd05149c91e693a9a76453a89402b3eeecdce1b94f649f3",
+        "gzip_bytes": 89061456,
+        "gzip_sha256": "c3fa879bcec35551eae750aa7d7795d193f6eac872e2eb2bad2f985f21c16256",
+        "path_in_repo": "sources/referring_provider_and_service_2017.csv.gz",
+        "retrieved_utc": "2026-12-22T00:21:57Z",
+        "table": "referring_provider_and_service_2017",
+        "url": "https://data.cms.gov/sites/default/files/2025-11/e5524438-dd1c-4e8c-b4d6-6da01adb4def/mup_dme_ry25_p05_v20_dy17_rfrhpr.csv",
+        "year": 2017
+      },
+      {
+        "api_id": "55290cc6-c6e9-41e3-9896-dc8c4a35daf7",
+        "csv_bytes": 683108900,
+        "csv_sha256": "19011eada857915117bd8beb9c7a6dc511b9a9eaaf3ca79e9733c6f7d1a20d6b",
+        "gzip_bytes": 90262511,
+        "gzip_sha256": "618dc573aecf6ea173578f468d63c550e16e12313d1bb0c7ed9eb3ca3539da0d",
+        "path_in_repo": "sources/referring_provider_and_service_2018.csv.gz",
+        "retrieved_utc": "2026-12-22T00:22:42Z",
+        "table": "referring_provider_and_service_2018",
+        "url": "https://data.cms.gov/sites/default/files/2025-11/28b8d437-63b7-41db-81df-27888404b3ae/mup_dme_ry25_p05_v20_dy18_rfrhpr.csv",
+        "year": 2018
+      },
+      {
+        "api_id": "eb0019f6-791d-4065-ae4e-4761d2f6c9f2",
+        "csv_bytes": 683701402,
+        "csv_sha256": "4917ec15cbe0da5966b4dcc74dcfb0afe0e66445a5ac324a5be4546d9da5f1e6",
+        "gzip_bytes": 92255386,
+        "gzip_sha256": "57e5d2a896e3d21cb47737fba27ceeba7deedc1987437781b445c4ca684d793d",
+        "path_in_repo": "sources/referring_provider_and_service_2019.csv.gz",
+        "retrieved_utc": "2026-12-22T00:23:27Z",
+        "table": "referring_provider_and_service_2019",
+        "url": "https://data.cms.gov/sites/default/files/2025-11/cc1e7411-049a-4431-ae0e-05b849971e14/mup_dme_ry25_p05_v20_dy19_rfrhpr.csv",
+        "year": 2019
+      },
+      {
+        "api_id": "323df359-ceac-4525-a350-e2cd9eb128fe",
+        "csv_bytes": 665587710,
+        "csv_sha256": "b1eb814537a5418d6ce687864a027ff04c6b101bc0064e910f65234db2c1c6aa",
+        "gzip_bytes": 91287978,
+        "gzip_sha256": "fc83a3a418bf99364f1d67c8c37c9ec8c6f024372400e9593cf7107711335b5d",
+        "path_in_repo": "sources/referring_provider_and_service_2020.csv.gz",
+        "retrieved_utc": "2026-12-22T00:24:12Z",
+        "table": "referring_provider_and_service_2020",
+        "url": "https://data.cms.gov/sites/default/files/2025-11/2b688191-01aa-47b3-913c-f41528db9985/mup_dme_ry25_p05_v20_dy20_rfrhpr.csv",
+        "year": 2020
+      },
+      {
+        "api_id": "46ae675c-bc81-40ca-aa79-64da1c1ec9d9",
+        "csv_bytes": 630215938,
+        "csv_sha256": "630e48fc49480e9e6cd40a8a2bd356ff627d018c6b2ea74f43c06cdd64059a8f",
+        "gzip_bytes": 86673885,
+        "gzip_sha256": "58076aab6e45a4646468e4b2cf67703e4629a4bc8db8b2cca77f6468fbbfc06b",
+        "path_in_repo": "sources/referring_provider_and_service_2021.csv.gz",
+        "retrieved_utc": "2026-12-22T00:24:57Z",
+        "table": "referring_provider_and_service_2021",
+        "url": "https://data.cms.gov/sites/default/files/2025-11/51c0118b-2d23-4289-a9cf-4f0b5338290f/mup_dme_ry25_p05_v20_dy21_rfrhpr.csv",
+        "year": 2021
+      },
+      {
+        "api_id": "0dd53b4b-67ba-48c7-b8fa-fecbdfc83b70",
+        "csv_bytes": 606299322,
+        "csv_sha256": "529733aaf78e4d5093c3332b8e1eff8d378f84a44ad8649d64a39409927115a3",
+        "gzip_bytes": 83148966,
+        "gzip_sha256": "475018fa968b823b8d12a29cfa0b0c8b6c2d3cc4d77dded3711168643bc554b7",
+        "path_in_repo": "sources/referring_provider_and_service_2022.csv.gz",
+        "retrieved_utc": "2026-12-22T00:25:36Z",
+        "table": "referring_provider_and_service_2022",
+        "url": "https://data.cms.gov/sites/default/files/2025-11/966e2f4d-a7e0-4347-8b15-eb04f54d0a7f/mup_dme_ry25_p05_v20_dy22_rfrhpr.csv",
+        "year": 2022
+      },
+      {
+        "api_id": "cee6e54c-f067-4e07-88f4-16214c016825",
+        "csv_bytes": 598490899,
+        "csv_sha256": "4a8205394ea21e69bd6ff4d1980103540469f514ddc6db5fcd6c74fdb022d28b",
+        "gzip_bytes": 80376471,
+        "gzip_sha256": "5e8eaf6bee1cb5e9bb807e011aa9939d5ab6862eb4778275dc790b26f85887f0",
+        "path_in_repo": "sources/referring_provider_and_service_2023.csv.gz",
+        "retrieved_utc": "2026-12-22T00:26:19Z",
+        "table": "referring_provider_and_service_2023",
+        "url": "https://data.cms.gov/sites/default/files/2025-06/959bcd27-4371-416d-bf8a-9d0537359a41/mup_dme_ry25_p05_v10_dy23_rfrhpr.csv",
+        "year": 2023
+      },
+      {
+        "api_id": "dac96878-a0ee-4cca-8082-a8e11f6ac7ed",
+        "csv_bytes": 559665948,
+        "csv_sha256": "09a335020ced509cff4af7b1fa665fb00048911c9186f5254786a1bbd0ea96c3",
+        "gzip_bytes": 76337289,
+        "gzip_sha256": "769df4638d847a672f2230eea53ce8f6a8714634901f56b7c383d28f3c5ebce1",
+        "path_in_repo": "sources/referring_provider_and_service_2024.csv.gz",
+        "retrieved_utc": "2026-12-22T00:26:59Z",
+        "table": "referring_provider_and_service_2024",
+        "url": "https://data.cms.gov/sites/default/files/2026-07/1ae6eac7-c8a5-4f1c-a82e-617f4bb65a5f/mup_dme_ry26_p05_v10_dy24_rfrhpr.csv",
+        "year": 2024
+      }
+    ],
+    "note": "Raw CSVs were hashed, fully validated cell-for-cell against the loaded tables, gzipped to sources/<table>.csv.gz and then deleted; the SHA-256 of every raw CSV and of every gzip is in sources/<table>.json and in the in-database _source_receipts table.",
+    "raw_csvs_retained": false
+  },
+  "verified": {
+    "data_revision": "008e950b9a581ae8d9edff2add5e23d7cc572316",
+    "methods": {
+      "DICTIONARY.md": "git-blob-sha1",
+      "README.md": "git-blob-sha1",
+      "cms-dmepos-referrer-services.duckdb": "lfs-sha256",
+      "release-manifest.json": "git-blob-sha1"
+    },
+    "revision": "7b0dfed2d43a5d91ff8feec7455920633d403be1",
+    "urls": {
+      "DICTIONARY.md": "https://huggingface.co/datasets/Nason/cms-dmepos-referrer-services-database/resolve/7b0dfed2d43a5d91ff8feec7455920633d403be1/DICTIONARY.md",
+      "README.md": "https://huggingface.co/datasets/Nason/cms-dmepos-referrer-services-database/resolve/7b0dfed2d43a5d91ff8feec7455920633d403be1/README.md",
+      "cms-dmepos-referrer-services.duckdb": "https://huggingface.co/datasets/Nason/cms-dmepos-referrer-services-database/resolve/7b0dfed2d43a5d91ff8feec7455920633d403be1/cms-dmepos-referrer-services.duckdb",
+      "release-manifest.json": "https://huggingface.co/datasets/Nason/cms-dmepos-referrer-services-database/resolve/7b0dfed2d43a5d91ff8feec7455920633d403be1/release-manifest.json"
+    },
+    "verified_at": "2026-12-22T00:31:51Z"
+  }
+}
